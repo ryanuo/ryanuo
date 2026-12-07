@@ -1,16 +1,15 @@
 # ⭐ ryanuo 的项目列表
 
-自动生成于 11/30/2026, 6:12:36 AM。
+自动生成于 12/7/2026, 6:15:47 AM。
 
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ryanuo%2FblazeB2%2Cryanuo%2FwhatToEat%2Cryanuo%2Fhexo-wx-api%2Cryanuo%2Fmarkdown-it-diagram%2Cryanuo%2Fryanuo.cc%2Cryanuo%2Fhexo-generator-wxapi%2Cryanuo%2Fcommit-3d%2Cryanuo%2Fdingding&type=date&legend=top-left)](https://www.star-history.com/#ryanuo/blazeB2&ryanuo/whatToEat&ryanuo/hexo-wx-api&ryanuo/markdown-it-diagram&ryanuo/ryanuo.cc&ryanuo/hexo-generator-wxapi&ryanuo/commit-3d&ryanuo/dingding&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/svg?repos=ryanuo%2FwhatToEat%2Cryanuo%2Fhexo-wx-api%2Cryanuo%2Fmarkdown-it-diagram%2Cryanuo%2Fryanuo.cc%2Cryanuo%2Fhexo-generator-wxapi%2Cryanuo%2Fcommit-3d%2Cryanuo%2Fdingding%2Cryanuo%2Fxpalmworm&type=date&legend=top-left)](https://www.star-history.com/#ryanuo/whatToEat&ryanuo/hexo-wx-api&ryanuo/markdown-it-diagram&ryanuo/ryanuo.cc&ryanuo/hexo-generator-wxapi&ryanuo/commit-3d&ryanuo/dingding&ryanuo/xpalmworm&type=date&legend=top-left)
 
 | 项目 | Star | 描述 |
 | ---- | ---- | ---- |
-| [blazeB2](https://github.com/ryanuo/blazeB2) | ⭐ 174 | 📷An image bed tool with CDN acceleration function developed based on backBlazeb2 API & ⚡ cloudflare |
-| [whatToEat](https://github.com/ryanuo/whatToEat) | ⭐ 114 | 今天吃什么？的决策工具，帮助你快速选择合适的菜谱。A decision tool for "What to eat today?" to help you quickly choose the right recipe. |
+| [whatToEat](https://github.com/ryanuo/whatToEat) | ⭐ 117 | 今天吃什么？的决策工具，帮助你快速选择合适的菜谱。A decision tool for "What to eat today?" to help you quickly choose the right recipe. |
 | [hexo-wx-api](https://github.com/ryanuo/hexo-wx-api) | ⭐ 18 | A WeChat applet based on the hexo framework |
 | [markdown-it-diagram](https://github.com/ryanuo/markdown-it-diagram) | ⭐ 14 | markdown-it-diagram is a markdown-it plugin for diagram. It supports mermaid, plantuml. It supports contorls like zoom, move. |
 | [ryanuo.cc](https://github.com/ryanuo/ryanuo.cc) | ⭐ 11 | 🐲Personal Homepage (Introduction, Navigation, Blog, Projects).Refer Antfu Template |
