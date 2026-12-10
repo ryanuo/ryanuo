@@ -7,7 +7,7 @@
     <a href="https://ryanuo.cc/posts">blog</a> .
     <a href="/PROJECTS.md">projects</a> .
     <a href="https://www.ryanuo.cc/demos">demos</a> .
-    <a href="https://oubuild.github.io/navs/">navs</a> .
+    <a href="https://navs.ryanuo.cc/">navs</a> .
     <a href="https://github.com/ryanuo/ryanuo/blob/master/use.md">use</a>
   </samp>
 </p>
