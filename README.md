@@ -28,11 +28,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-HTML         51 mins               ██████████░░░░░░░░░░░░░░░   39.51 %
-Bash         22 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.54 %
-Markdown     18 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.17 %
-TypeScript   11 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.78 %
-Other        10 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
