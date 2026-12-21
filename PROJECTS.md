@@ -1,6 +1,6 @@
 # ⭐ ryanuo 的项目列表
 
-自动生成于 12/14/2026, 12:28:47 PM。
+自动生成于 12/21/2026, 3:58:38 AM。
 
 
 ## Star History
@@ -9,7 +9,7 @@
 
 | 项目 | Star | 描述 |
 | ---- | ---- | ---- |
-| [whatToEat](https://github.com/ryanuo/whatToEat) | ⭐ 119 | 今天吃什么？的决策工具，帮助你快速选择合适的菜谱。A decision tool for "What to eat today?" to help you quickly choose the right recipe. |
+| [whatToEat](https://github.com/ryanuo/whatToEat) | ⭐ 121 | 今天吃什么？的决策工具，帮助你快速选择合适的菜谱。A decision tool for "What to eat today?" to help you quickly choose the right recipe. |
 | [hexo-wx-api](https://github.com/ryanuo/hexo-wx-api) | ⭐ 18 | A WeChat applet based on the hexo framework |
 | [markdown-it-diagram](https://github.com/ryanuo/markdown-it-diagram) | ⭐ 14 | markdown-it-diagram is a markdown-it plugin for diagram. It supports mermaid, plantuml. It supports contorls like zoom, move. |
 | [ryanuo.cc](https://github.com/ryanuo/ryanuo.cc) | ⭐ 12 | 🐲Personal Homepage (Introduction, Navigation, Blog, Projects).Refer Antfu Template |
